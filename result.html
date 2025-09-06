@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result - SAR Colorization & Segmentation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            margin: 0;
+            padding: 2rem;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .image-box {
+            text-align: center;
+            background: white;
+            padding: 1rem;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .image-box img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 1.1rem;
+            color: #1f2937;
+            text-decoration: none;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>🛰️ SAR Image Results</h1>
+
+    <div class="image-grid">
+        <div class="image-box">
+            <h3>Original Image</h3>
+            <img src="{{ original }}" alt="Original SAR">
+        </div>
+        <div class="image-box">
+            <h3>Colorized Image</h3>
+            <img src="{{ colorized }}" alt="Colorized">
+        </div>
+        <div class="image-box">
+            <h3>Segmentation Mask</h3>
+            <img src="{{ mask }}" alt="Mask">
+        </div>
+        <div class="image-box">
+            <h3>Overlay</h3>
+            <img src="{{ overlay }}" alt="Overlay">
+        </div>
+        <div class="image-box">
+            <h3>Combined Output</h3>
+            <img src="{{ combined }}" alt="Combined">
+        </div>
+    </div>
+
+    <a class="back-link" href="/">⬅️ Upload Another Image</a>
+</body>
+</html>
